@@ -1,0 +1,6 @@
+{
+  "name": "MedikaDigital HMS",
+  "description": "Sistem Manajemen Rumah Sakit Terintegrasi dengan fitur Registrasi Pasien, Rekam Medis/Diagnosa, dan Kasir/Billing otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
